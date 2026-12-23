@@ -23,8 +23,10 @@
 		{#if canCreate}
 			<a
 				class="btn btn-primary"
-				href={resolve('/t/[tenant]/assets/new', { tenant: data.tenant.slug })}>{t('assets.add')}</a
+				href={resolve('/t/[tenant]/assets/new', { tenant: data.tenant.slug })}
 			>
+				{t('assets.add')}
+			</a>
 		{/if}
 	</div>
 
@@ -38,21 +40,21 @@
 			<select id="category" name="category">
 				<option value="">{t('assets.all_categories')}</option>
 				{#each data.categories as c (c.id)}
-					<option value={c.id} selected={data.filters.categoryId === c.id}
-						>{categoryName.get(c.id)}</option
-					>
+					<option value={c.id} selected={data.filters.categoryId === c.id}>
+						{categoryName.get(c.id)}
+					</option>
 				{/each}
 			</select>
 		</div>
 		<div class="field">
 			<label for="status">{t('assets.field.status')}</label>
 			<select id="status" name="status">
-				<option value="current" selected={data.filters.status === 'current'}
-					>{t('assets.status_current')}</option
-				>
-				<option value="all" selected={data.filters.status === 'all'}
-					>{t('assets.status_all')}</option
-				>
+				<option value="current" selected={data.filters.status === 'current'}>
+					{t('assets.status_current')}
+				</option>
+				<option value="all" selected={data.filters.status === 'all'}>
+					{t('assets.status_all')}
+				</option>
 				{#each Object.entries(ASSET_STATUS_KEYS) as [value, key] (value)}
 					<option {value} selected={data.filters.status === value}>{t(key)}</option>
 				{/each}
@@ -81,12 +83,14 @@
 						<tr>
 							<td>{a.tag ?? ''}</td>
 							<td>
-								<a href={resolve('/t/[tenant]/assets/[id]', { tenant: data.tenant.slug, id: a.id })}
-									>{assetTitle(t, a)}</a
+								<a
+									href={resolve('/t/[tenant]/assets/[id]', { tenant: data.tenant.slug, id: a.id })}
 								>
+									{assetTitle(t, a)}
+								</a>
 								{#if a.ownership === 'private'}<span class="muted">
-										· {t('assets.ownership.private')}</span
-									>{/if}
+										· {t('assets.ownership.private')}
+									</span>{/if}
 							</td>
 							<td>{categoryName.get(a.categoryId)}</td>
 							<td>{a.serialNumber ?? ''}</td>

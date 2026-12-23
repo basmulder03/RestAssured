@@ -55,8 +55,10 @@
 								href={resolve('/t/[tenant]/members/[id]', {
 									tenant: data.tenant.slug,
 									id: member.id
-								})}>{memberName(t, member)}</a
+								})}
 							>
+								{memberName(t, member)}
+							</a>
 						</td>
 						<td>{member.hasAccount ? t('members.has_account') : t('members.no_account')}</td>
 						<td>{member.roleIds.map((id) => roleNames.get(id)).join(', ')}</td>

@@ -162,8 +162,9 @@
 			<div class="field">
 				<label for="density">{t('theme.density_label')}</label>
 				<select id="density" name="density" bind:value={theme.density}>
-					{#each data.options.densities as d (d)}<option value={d}>{t(LABELS[d] ?? d)}</option
-						>{/each}
+					{#each data.options.densities as d (d)}<option value={d}>
+							{t(LABELS[d] ?? d)}
+						</option>{/each}
 				</select>
 			</div>
 
@@ -182,9 +183,9 @@
 						<div class="body stack">
 							<p>
 								{t('theme.preview_text')}
-								<a href="#preview-{mode}" onclick={(e) => e.preventDefault()}
-									>{t('theme.preview_link')}</a
-								>
+								<a href="#preview-{mode}" onclick={(e) => e.preventDefault()}>
+									{t('theme.preview_link')}
+								</a>
 							</p>
 							<div class="row">
 								<button class="btn btn-primary" type="button">{t('theme.preview_button')}</button>

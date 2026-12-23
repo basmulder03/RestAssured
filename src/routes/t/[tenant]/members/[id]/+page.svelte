@@ -67,12 +67,13 @@
 						<li>
 							<a
 								href={resolve('/t/[tenant]/assets/[id]', { tenant: data.tenant.slug, id: loan.id })}
-								>{assetTitle(t, loan)}</a
 							>
+								{assetTitle(t, loan)}
+							</a>
 							{#if loan.serialNumber}<span class="muted"> · {loan.serialNumber}</span>{/if}
 							<span class="muted">
-								· {t('assets.since', { date: formatDateTime(data.locale, loan.since) })}</span
-							>
+								· {t('assets.since', { date: formatDateTime(data.locale, loan.since) })}
+							</span>
 						</li>
 					{/each}
 				</ul>

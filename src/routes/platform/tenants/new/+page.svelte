@@ -54,9 +54,9 @@
 					aria-invalid={!!errors.slug}
 					aria-describedby="slug-hint"
 				/>
-				<span class="hint" id="slug-hint"
-					>{errors.slug ? t(errors.slug) : t('platform.slug_hint')}</span
-				>
+				<span class="hint" id="slug-hint">
+					{errors.slug ? t(errors.slug) : t('platform.slug_hint')}
+				</span>
 			</div>
 			<div class="field">
 				<label for="defaultLocale">{t('platform.club_language')}</label>

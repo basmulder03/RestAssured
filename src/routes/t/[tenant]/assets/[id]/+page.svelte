@@ -62,9 +62,9 @@
 		<p class="holder">
 			{holderLabel(t, a.holder)}
 			{#if a.holder}
-				<span class="muted"
-					>· {t('assets.since', { date: formatDateTime(data.locale, a.holder.since) })}</span
-				>
+				<span class="muted">
+					· {t('assets.since', { date: formatDateTime(data.locale, a.holder.since) })}
+				</span>
 			{/if}
 		</p>
 
@@ -104,9 +104,9 @@
 							{#if data.locations.length}
 								<optgroup label={t('assignments.to_location')}>
 									{#each data.locations as l (l.id)}
-										<option value="location:{l.id}" disabled={a.holder?.id === l.id}
-											>{l.name}</option
-										>
+										<option value="location:{l.id}" disabled={a.holder?.id === l.id}>
+											{l.name}
+										</option>
 									{/each}
 								</optgroup>
 							{/if}

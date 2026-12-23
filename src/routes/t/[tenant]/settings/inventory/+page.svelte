@@ -80,11 +80,9 @@
 						<form method="POST" action="?/archiveCategory">
 							<input type="hidden" name="id" value={c.id} />
 							<input type="hidden" name="archived" value={String(!c.archived)} />
-							<button class="btn-link" type="submit"
-								>{c.archived
-									? t('inventory_settings.restore')
-									: t('inventory_settings.archive')}</button
-							>
+							<button class="btn-link" type="submit">
+								{c.archived ? t('inventory_settings.restore') : t('inventory_settings.archive')}
+							</button>
 						</form>
 					</details>
 				</li>
@@ -127,9 +125,9 @@
 					<form method="POST" action="?/renameLocation" class="inline">
 						<input type="hidden" name="id" value={l.id} />
 						<div class="field">
-							<label class="visually-hidden" for="loc-{l.id}"
-								>{t('inventory_settings.location_name')}</label
-							>
+							<label class="visually-hidden" for="loc-{l.id}">
+								{t('inventory_settings.location_name')}
+							</label>
 							<input id="loc-{l.id}" name="name" maxlength="200" value={l.name} />
 						</div>
 						<button class="btn" type="submit">{t('common.save')}</button>
@@ -137,11 +135,9 @@
 					<form method="POST" action="?/archiveLocation">
 						<input type="hidden" name="id" value={l.id} />
 						<input type="hidden" name="archived" value={String(!l.archived)} />
-						<button class="btn-link" type="submit"
-							>{l.archived
-								? t('inventory_settings.restore')
-								: t('inventory_settings.archive')}</button
-						>
+						<button class="btn-link" type="submit">
+							{l.archived ? t('inventory_settings.restore') : t('inventory_settings.archive')}
+						</button>
 					</form>
 				</li>
 			{/each}
