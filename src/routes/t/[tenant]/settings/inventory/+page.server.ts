@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, type RequestEvent } from '@sveltejs/kit';
 import * as v from 'valibot';
-import { domainFailure, fieldErrors, formValues } from '$lib/server/forms';
-import { requirePermission, requireTenant, requireUser } from '$lib/server/guards';
+import { domainFailure, fieldErrors, formValues } from '#lib/server/forms.ts';
+import { requirePermission, requireTenant, requireUser } from '#lib/server/guards.ts';
 import {
 	CategorySchema,
 	createCategory,
@@ -14,8 +14,8 @@ import {
 	renameLocation,
 	setCategoryArchived,
 	setLocationArchived
-} from '$lib/server/inventory';
-import { runtime } from '$lib/server/runtime';
+} from '#lib/server/inventory.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 function actorOf({ locals, url }: Pick<RequestEvent, 'locals' | 'url'>) {

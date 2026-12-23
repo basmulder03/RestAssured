@@ -2,21 +2,21 @@
 // Local development only: known accounts and demo data, so you can sign in and click around.
 // Refuses to run against anything but a database on this machine. Idempotent: re-running
 // resets the demo passwords and leaves existing data alone.
-import { assignAsset, createAsset, type AssetInput } from '$lib/server/assets';
-import { acceptInvite } from '$lib/server/auth/links';
-import { hashPassword } from '$lib/server/auth/password';
-import { createDb } from '$lib/server/db';
-import { withTenant } from '$lib/server/db/tenant';
-import { createLocation, listCategories } from '$lib/server/inventory';
+import { assignAsset, createAsset, type AssetInput } from '#lib/server/assets.ts';
+import { acceptInvite } from '#lib/server/auth/links.ts';
+import { hashPassword } from '#lib/server/auth/password.ts';
+import { createDb } from '#lib/server/db/index.ts';
+import { withTenant } from '#lib/server/db/tenant.ts';
+import { createLocation, listCategories } from '#lib/server/inventory.ts';
 import {
 	createMember,
 	inviteMember,
 	listRoles,
 	setMemberRoles,
 	type Actor
-} from '$lib/server/members';
-import { createSuperAdmin, provisionTenant } from '$lib/server/platform';
-import { resolveTenantContext } from '$lib/server/tenancy';
+} from '#lib/server/members.ts';
+import { createSuperAdmin, provisionTenant } from '#lib/server/platform.ts';
+import { resolveTenantContext } from '#lib/server/tenancy.ts';
 import { loadDotEnv } from './env';
 
 export const DEV_PASSWORD = 'restassured-dev';

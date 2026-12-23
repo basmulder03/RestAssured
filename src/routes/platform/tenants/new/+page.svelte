@@ -1,14 +1,15 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import LinkShare from '$lib/components/LinkShare.svelte';
-	import { useT } from '$lib/i18n/context';
+	import LinkShare from '#lib/components/LinkShare.svelte';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data, form } = $props();
 	const t = useT();
 	const errors = $derived((form && 'errors' in form ? form.errors : {}) as Record<string, string>);
 	const values = $derived((form && 'values' in form ? form.values : {}) as Record<string, string>);
 </script>
+
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 
 <svelte:head>
 	<title>{t('platform.new_club')} · {t('common.app_name')}</title>
@@ -24,7 +25,10 @@
 			qrSvg={form.created.qrSvg}
 			locale={data.locale}
 		/>
-		<p><a href={resolve('/platform')}>{t('platform.back_to_list')}</a></p>
+
+		<p>
+			<a href={resolve('platform')}>{t('platform.back_to_list')}</a>
+		</p>
 	{:else}
 		<form method="POST" class="stack">
 			<h1>{t('platform.new_club')}</h1>

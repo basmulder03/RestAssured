@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail } from '@sveltejs/kit';
 import * as v from 'valibot';
-import { DomainError } from '$lib/server/errors';
-import { requirePlatformAdmin } from '$lib/server/guards';
-import { provisionTenant, ProvisionTenantSchema } from '$lib/server/platform';
-import { qrSvg } from '$lib/server/qr';
-import { runtime } from '$lib/server/runtime';
+import { DomainError } from '#lib/server/errors.ts';
+import { requirePlatformAdmin } from '#lib/server/guards.ts';
+import { provisionTenant, ProvisionTenantSchema } from '#lib/server/platform.ts';
+import { qrSvg } from '#lib/server/qr.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 export const load: PageServerLoad = ({ locals }) => {

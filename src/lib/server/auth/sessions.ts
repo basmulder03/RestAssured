@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { sql, type Kysely } from 'kysely';
-import type { DB } from '$lib/server/db/schema';
-import { hashSecret, newSecret } from '$lib/server/auth/secrets';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { hashSecret, newSecret } from '#lib/server/auth/secrets.ts';
 
 // ADR-0004: idle timeout 14 days, absolute lifetime 60 days.
 export const SESSION_IDLE_DAYS = 14;

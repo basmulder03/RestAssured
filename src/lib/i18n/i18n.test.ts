@@ -1,7 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { describe, expect, it } from 'vitest';
-import { formatMessage, messageVariables } from '$lib/i18n/format';
-import { buildDictionaries, createTranslator, dictionaries, resolveLocale } from '$lib/i18n';
+import { formatMessage, messageVariables } from '#lib/i18n/format.ts';
+import {
+	buildDictionaries,
+	createTranslator,
+	dictionaries,
+	resolveLocale
+} from '#lib/i18n/index.ts';
 
 describe('formatMessage', () => {
 	it('interpolates variables and leaves unknown ones visible', () => {

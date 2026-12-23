@@ -2,8 +2,8 @@
 <!-- ADR-0004 manual delivery: a one-time link shown once, to copy or scan and hand over. -->
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { useT } from '$lib/i18n/context';
-	import { formatDateTime } from '$lib/i18n/intl';
+	import { useT } from '#lib/i18n/context.ts';
+	import { formatDateTime } from '#lib/i18n/intl.ts';
 
 	let {
 		url,

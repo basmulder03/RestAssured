@@ -1,8 +1,7 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { useT } from '$lib/i18n/context';
-	import { formatDateTime } from '$lib/i18n/intl';
+	import { useT } from '#lib/i18n/context.ts';
+	import { formatDateTime } from '#lib/i18n/intl.ts';
 
 	let { data } = $props();
 	const t = useT();
@@ -15,6 +14,8 @@
 	};
 </script>
 
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+
 <svelte:head>
 	<title>{t('platform.title')} · {t('common.app_name')}</title>
 </svelte:head>
@@ -22,7 +23,7 @@
 <div class="stack">
 	<h1>{t('platform.title')}</h1>
 	<p>
-		<a class="btn btn-primary" href={resolve('/platform/tenants/new')}>{t('platform.new_club')}</a>
+		<a class="btn btn-primary" href={resolve('platform/tenants/new')}>{t('platform.new_club')}</a>
 	</p>
 
 	{#if data.tenants.length === 0}

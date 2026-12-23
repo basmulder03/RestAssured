@@ -1,13 +1,13 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import AssetFields from '$lib/components/AssetFields.svelte';
-	import type { Permission } from '$lib/domain/permissions';
-	import { formatMoney } from '$lib/domain/money';
-	import { ASSET_STATUS_KEYS, assetTitle, holderLabel } from '$lib/i18n/assets';
-	import { useT } from '$lib/i18n/context';
-	import { formatDateTime } from '$lib/i18n/intl';
-	import { entityLabel, memberName } from '$lib/i18n/labels';
+	import AssetFields from '#lib/components/AssetFields.svelte';
+	import type { Permission } from '#lib/domain/permissions.ts';
+	import { formatMoney } from '#lib/domain/money.ts';
+	import { ASSET_STATUS_KEYS, assetTitle, holderLabel } from '#lib/i18n/assets.ts';
+	import { useT } from '#lib/i18n/context.ts';
+	import { formatDateTime } from '#lib/i18n/intl.ts';
+	import { entityLabel, memberName } from '#lib/i18n/labels.ts';
 
 	let { data, form } = $props();
 	const t = useT();

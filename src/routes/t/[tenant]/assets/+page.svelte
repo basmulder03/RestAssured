@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { ASSET_STATUS_KEYS, assetTitle, holderLabel } from '$lib/i18n/assets';
-	import { useT } from '$lib/i18n/context';
-	import { entityLabel } from '$lib/i18n/labels';
+	import { ASSET_STATUS_KEYS, assetTitle, holderLabel } from '#lib/i18n/assets.ts';
+	import { useT } from '#lib/i18n/context.ts';
+	import { entityLabel } from '#lib/i18n/labels.ts';
 
 	let { data } = $props();
 	const t = useT();

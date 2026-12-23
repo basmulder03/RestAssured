@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import MemberFields from '$lib/components/MemberFields.svelte';
-	import { useT } from '$lib/i18n/context';
-	import { entityLabel, memberName } from '$lib/i18n/labels';
+	import MemberFields from '#lib/components/MemberFields.svelte';
+	import { useT } from '#lib/i18n/context.ts';
+	import { entityLabel, memberName } from '#lib/i18n/labels.ts';
 
 	let { data, form } = $props();
 	const t = useT();

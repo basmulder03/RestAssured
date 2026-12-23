@@ -14,16 +14,16 @@ import {
 	returnAsset,
 	updateAsset,
 	type AssetInput
-} from '$lib/server/assets';
-import type { DB } from '$lib/server/db/schema';
+} from '#lib/server/assets.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
 import {
 	createCategory,
 	createLocation,
 	listCategories,
 	renameCategory,
 	setLocationArchived
-} from '$lib/server/inventory';
-import { createMember, setMemberStatus, type Actor } from '$lib/server/members';
+} from '#lib/server/inventory.ts';
+import { createMember, setMemberStatus, type Actor } from '#lib/server/members.ts';
 import { appUrl, connect } from './db';
 import { helpers } from './helpers';
 

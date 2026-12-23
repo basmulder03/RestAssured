@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { requirePlatformAdmin } from '$lib/server/guards';
-import { listTenants } from '$lib/server/platform';
-import { runtime } from '$lib/server/runtime';
+import { requirePlatformAdmin } from '#lib/server/guards.ts';
+import { listTenants } from '#lib/server/platform.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ locals }) => {

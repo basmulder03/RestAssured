@@ -8,12 +8,12 @@ import {
 	consumePasswordReset,
 	describeInvite,
 	type SignedIn
-} from '$lib/server/auth/links';
-import { LIMITS, withinRateLimit } from '$lib/server/auth/rate-limit';
-import { findUsableToken } from '$lib/server/auth/tokens';
-import { DomainError } from '$lib/server/errors';
-import { setSessionCookie } from '$lib/server/guards';
-import { runtime } from '$lib/server/runtime';
+} from '#lib/server/auth/links.ts';
+import { LIMITS, withinRateLimit } from '#lib/server/auth/rate-limit.ts';
+import { findUsableToken } from '#lib/server/auth/tokens.ts';
+import { DomainError } from '#lib/server/errors.ts';
+import { setSessionCookie } from '#lib/server/guards.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 const PRIVATE_HEADERS = { 'Referrer-Policy': 'no-referrer', 'Cache-Control': 'no-store' };

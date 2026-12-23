@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, redirect } from '@sveltejs/kit';
-import { loginWithPassword } from '$lib/server/auth/login';
-import { DomainError } from '$lib/server/errors';
-import { safeRedirectPath, setSessionCookie } from '$lib/server/guards';
-import { runtime } from '$lib/server/runtime';
+import { loginWithPassword } from '#lib/server/auth/login.ts';
+import { DomainError } from '#lib/server/errors.ts';
+import { safeRedirectPath, setSessionCookie } from '#lib/server/guards.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 export const load: PageServerLoad = ({ locals, url }) => {

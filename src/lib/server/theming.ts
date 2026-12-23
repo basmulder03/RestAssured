@@ -9,12 +9,12 @@ import {
 	type Font,
 	type Radius,
 	type Theme
-} from '$lib/domain/theme';
-import { act, read, type Actor } from '$lib/server/actor';
-import { auditTenant } from '$lib/server/audit';
-import type { DB } from '$lib/server/db/schema';
-import { withTenant } from '$lib/server/db/tenant';
-import { DomainError } from '$lib/server/errors';
+} from '#lib/domain/theme.ts';
+import { act, read, type Actor } from '#lib/server/actor.ts';
+import { auditTenant } from '#lib/server/audit.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { withTenant } from '#lib/server/db/tenant.ts';
+import { DomainError } from '#lib/server/errors.ts';
 
 type Row = {
 	color_primary: string;

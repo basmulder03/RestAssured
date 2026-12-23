@@ -2,9 +2,9 @@
 // Club themes (ADR-0002): permission, validation, versioning, and the CSS cache.
 import type { Kysely } from 'kysely';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { DEFAULT_THEME } from '$lib/domain/theme';
-import type { DB } from '$lib/server/db/schema';
-import { getTheme, saveTheme, tenantThemeCss } from '$lib/server/theming';
+import { DEFAULT_THEME } from '#lib/domain/theme.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { getTheme, saveTheme, tenantThemeCss } from '#lib/server/theming.ts';
 import { appUrl, connect } from './db';
 import { helpers } from './helpers';
 

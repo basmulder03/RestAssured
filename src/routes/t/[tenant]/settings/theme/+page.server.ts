@@ -7,11 +7,11 @@ import {
 	RADII,
 	themeProblems,
 	type Theme
-} from '$lib/domain/theme';
-import { domainFailure, formValues } from '$lib/server/forms';
-import { requirePermission, requireUser } from '$lib/server/guards';
-import { runtime } from '$lib/server/runtime';
-import { getTheme, saveTheme } from '$lib/server/theming';
+} from '#lib/domain/theme.ts';
+import { domainFailure, formValues } from '#lib/server/forms.ts';
+import { requirePermission, requireUser } from '#lib/server/guards.ts';
+import { runtime } from '#lib/server/runtime.ts';
+import { getTheme, saveTheme } from '#lib/server/theming.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 function actorOf({ locals, url }: Pick<RequestEvent, 'locals' | 'url'>) {

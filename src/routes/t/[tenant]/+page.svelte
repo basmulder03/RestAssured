@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { useT } from '$lib/i18n/context';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data } = $props();
 	const t = useT();

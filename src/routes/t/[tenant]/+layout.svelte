@@ -2,8 +2,8 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import type { Permission } from '$lib/domain/permissions';
-	import { useT } from '$lib/i18n/context';
+	import type { Permission } from '#lib/domain/permissions.ts';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data, children } = $props();
 	const t = useT();

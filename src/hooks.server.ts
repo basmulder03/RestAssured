@@ -1,14 +1,15 @@
+import type { Handle, ServerInit } from '@sveltejs/kit/hooks';
+
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import type { Handle, ServerInit } from '@sveltejs/kit';
-import { dev } from '$app/environment';
-import { env } from '$env/dynamic/private';
-import { resolveLocale } from '$lib/i18n';
-import { sessionCookieName, validateSession } from '$lib/server/auth/sessions';
-import { allowStyleHash, styleHash } from '$lib/server/csp';
-import { clearSessionCookie } from '$lib/server/guards';
-import { initRuntime, runtime } from '$lib/server/runtime';
-import { resolveTenantContext } from '$lib/server/tenancy';
-import { tenantThemeCss } from '$lib/server/theming';
+import { dev } from '$app/env';
+import * as env from '$app/env/private';
+import { resolveLocale } from '#lib/i18n/index.ts';
+import { sessionCookieName, validateSession } from '#lib/server/auth/sessions.ts';
+import { allowStyleHash, styleHash } from '#lib/server/csp.ts';
+import { clearSessionCookie } from '#lib/server/guards.ts';
+import { initRuntime, runtime } from '#lib/server/runtime.ts';
+import { resolveTenantContext } from '#lib/server/tenancy.ts';
+import { tenantThemeCss } from '#lib/server/theming.ts';
 
 export const init: ServerInit = async () => {
 	await initRuntime(env);
