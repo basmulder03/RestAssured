@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import type { Locale } from '$lib/i18n';
-import type { SessionUser } from '$lib/server/auth/sessions';
-import type { TenantContext } from '$lib/server/tenancy';
+import type { Locale } from '#lib/i18n/index.ts';
+import type { SessionUser } from '#lib/server/auth/sessions.ts';
+import type { TenantContext } from '#lib/server/tenancy.ts';
 
 declare global {
 	namespace App {

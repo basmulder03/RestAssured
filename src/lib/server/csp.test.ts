@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { describe, expect, it } from 'vitest';
-import { allowStyleHash, styleHash } from '$lib/server/csp';
+import { allowStyleHash, styleHash } from '#lib/server/csp.ts';
 
 describe('allowStyleHash', () => {
 	const hash = styleHash(':root{--x:1}');

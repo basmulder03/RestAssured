@@ -11,9 +11,9 @@
 		themeVariables,
 		themeProblems,
 		type Theme
-	} from '$lib/domain/theme';
+	} from '#lib/domain/theme.ts';
 	import { untrack } from 'svelte';
-	import { useT } from '$lib/i18n/context';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data, form } = $props();
 	const t = useT();

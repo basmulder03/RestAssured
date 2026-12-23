@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { ASSET_STATUSES, listAssets, type AssetFilters } from '$lib/server/assets';
-import { requirePermission, requireUser } from '$lib/server/guards';
-import { listCategories } from '$lib/server/inventory';
-import { runtime } from '$lib/server/runtime';
+import { ASSET_STATUSES, listAssets, type AssetFilters } from '#lib/server/assets.ts';
+import { requirePermission, requireUser } from '#lib/server/guards.ts';
+import { listCategories } from '#lib/server/inventory.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { PageServerLoad } from './$types';
 
 // Filters are plain query parameters so the list works (and can be bookmarked) without JS.

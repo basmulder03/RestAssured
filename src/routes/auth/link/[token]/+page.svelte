@@ -1,11 +1,12 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { useT } from '$lib/i18n/context';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data, form } = $props();
 	const t = useT();
 </script>
+
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 
 <svelte:head>
 	<title>{t('common.app_name')}</title>
@@ -20,7 +21,7 @@
 	{#if data.kind === 'invalid'}
 		<h1>{t('links.invalid_title')}</h1>
 		<p>{t('links.errors.invalid')}</p>
-		<p><a href={resolve('/login')}>{t('auth.sign_in')}</a></p>
+		<p><a href={resolve('login')}>{t('auth.sign_in')}</a></p>
 	{:else if data.kind === 'magic_login'}
 		<form method="POST" action="?/login" class="stack">
 			<h1>{t('links.login_title')}</h1>

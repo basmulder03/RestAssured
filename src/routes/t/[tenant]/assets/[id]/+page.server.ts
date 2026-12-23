@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, redirect, type RequestEvent } from '@sveltejs/kit';
 import * as v from 'valibot';
-import { assetFormValues, assetPageOptions } from '$lib/server/asset-forms';
+import { assetFormValues, assetPageOptions } from '#lib/server/asset-forms.ts';
 import {
 	ASSET_FORM_FIELDS,
 	assetHistory,
@@ -14,10 +14,10 @@ import {
 	returnAsset,
 	ReturnDetailsSchema,
 	updateAsset
-} from '$lib/server/assets';
-import { domainFailure, formValues, loadFailure } from '$lib/server/forms';
-import { requireTenant, requireUser } from '$lib/server/guards';
-import { runtime } from '$lib/server/runtime';
+} from '#lib/server/assets.ts';
+import { domainFailure, formValues, loadFailure } from '#lib/server/forms.ts';
+import { requireTenant, requireUser } from '#lib/server/guards.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 // Permissions are enforced in $lib/server/assets; the actor carries the verified club context.

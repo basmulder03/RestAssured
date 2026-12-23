@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, redirect } from '@sveltejs/kit';
 import * as v from 'valibot';
-import { domainFailure, fieldErrors, formValues } from '$lib/server/forms';
-import { requirePermission, requireUser } from '$lib/server/guards';
-import { createMember, listMembers, listRoles, MemberSchema } from '$lib/server/members';
-import { runtime } from '$lib/server/runtime';
+import { domainFailure, fieldErrors, formValues } from '#lib/server/forms.ts';
+import { requirePermission, requireUser } from '#lib/server/guards.ts';
+import { createMember, listMembers, listRoles, MemberSchema } from '#lib/server/members.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 const FIELDS = ['displayName', 'email', 'phone', 'memberNumber', 'notes'] as const;

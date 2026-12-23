@@ -1,14 +1,15 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import '../app.css';
 	import { resolve } from '$app/paths';
-	import { setI18n, useT } from '$lib/i18n/context';
+	import { setI18n, useT } from '#lib/i18n/context.ts';
 
 	let { data, children } = $props();
 	setI18n(() => data.locale);
 	const t = useT();
 	const otherClubs = $derived(data.clubs.filter((c) => c.slug !== data.currentClub?.slug));
 </script>
+
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 
 <div class="page">
 	{#if data.user}
@@ -27,9 +28,9 @@
 					</details>
 				{/if}
 				{#if data.user.isPlatformAdmin}
-					<a href={resolve('/platform')}>{t('nav.platform')}</a>
+					<a href={resolve('platform')}>{t('nav.platform')}</a>
 				{/if}
-				<a href={resolve('/account')}>{t('nav.account')}</a>
+				<a href={resolve('account')}>{t('nav.account')}</a>
 				<form method="POST" action="/logout">
 					<button class="btn-link" type="submit">{t('nav.sign_out')}</button>
 				</form>

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, redirect } from '@sveltejs/kit';
-import { assetPageOptions, EMPTY_ASSET_FORM } from '$lib/server/asset-forms';
-import { ASSET_FORM_FIELDS, createAsset, parseAssetForm } from '$lib/server/assets';
-import { domainFailure, formValues } from '$lib/server/forms';
-import { requirePermission, requireUser } from '$lib/server/guards';
-import { runtime } from '$lib/server/runtime';
+import { assetPageOptions, EMPTY_ASSET_FORM } from '#lib/server/asset-forms.ts';
+import { ASSET_FORM_FIELDS, createAsset, parseAssetForm } from '#lib/server/assets.ts';
+import { domainFailure, formValues } from '#lib/server/forms.ts';
+import { requirePermission, requireUser } from '#lib/server/guards.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ locals, url }) => {

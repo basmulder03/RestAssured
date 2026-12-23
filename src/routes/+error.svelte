@@ -2,7 +2,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import { useT } from '$lib/i18n/context';
+	import { useT } from '#lib/i18n/context.ts';
 
 	const t = useT();
 	const messageKey = $derived(

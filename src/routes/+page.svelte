@@ -1,21 +1,22 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { useT } from '$lib/i18n/context';
+	import { useT } from '#lib/i18n/context.ts';
 
 	let { data } = $props();
 	const t = useT();
 </script>
 
-<svelte:head>
-	<title>{t('common.app_name')}</title>
-</svelte:head>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<svelte:head><title>{t('common.app_name')}</title></svelte:head>
 
 {#if !data.signedIn}
 	<section class="hero">
 		<h1>{t('common.app_name')}</h1>
 		<p class="tagline">{t('common.tagline')}</p>
-		<p><a class="btn btn-primary" href={resolve('/login')}>{t('auth.sign_in')}</a></p>
+
+		<p>
+			<a class="btn btn-primary" href={resolve('login')}>{t('auth.sign_in')}</a>
+		</p>
 	</section>
 {:else}
 	<section class="card stack">

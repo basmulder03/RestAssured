@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <script lang="ts">
-	import { ASSET_STATUS_KEYS } from '$lib/i18n/assets';
-	import { useT } from '$lib/i18n/context';
+	import { ASSET_STATUS_KEYS } from '#lib/i18n/assets.ts';
+	import { useT } from '#lib/i18n/context.ts';
 
 	type Option = { id: string; label: string };
 	let {

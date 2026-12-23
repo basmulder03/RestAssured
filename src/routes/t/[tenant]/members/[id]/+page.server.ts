@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { fail, type RequestEvent } from '@sveltejs/kit';
 import * as v from 'valibot';
-import { assetsHeldBy } from '$lib/server/assets';
-import { domainFailure, fieldErrors, formValues, loadFailure } from '$lib/server/forms';
-import { requireTenant, requireUser } from '$lib/server/guards';
+import { assetsHeldBy } from '#lib/server/assets.ts';
+import { domainFailure, fieldErrors, formValues, loadFailure } from '#lib/server/forms.ts';
+import { requireTenant, requireUser } from '#lib/server/guards.ts';
 import {
 	getMember,
 	inviteMember,
@@ -14,9 +14,9 @@ import {
 	setMemberStatus,
 	updateMember,
 	type IssuedLink
-} from '$lib/server/members';
-import { qrSvg } from '$lib/server/qr';
-import { runtime } from '$lib/server/runtime';
+} from '#lib/server/members.ts';
+import { qrSvg } from '#lib/server/qr.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 const FIELDS = ['displayName', 'email', 'phone', 'memberNumber', 'notes'] as const;

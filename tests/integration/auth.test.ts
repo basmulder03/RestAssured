@@ -8,16 +8,16 @@ import {
 	consumeMagicLogin,
 	consumePasswordReset,
 	describeInvite
-} from '$lib/server/auth/links';
-import { changePassword, loginWithPassword } from '$lib/server/auth/login';
-import { withinRateLimit } from '$lib/server/auth/rate-limit';
-import { hashSecret } from '$lib/server/auth/secrets';
-import { createSession, revokeUserSessions, validateSession } from '$lib/server/auth/sessions';
-import { issueToken } from '$lib/server/auth/tokens';
-import type { DB } from '$lib/server/db/schema';
-import { withTenant } from '$lib/server/db/tenant';
-import { createSuperAdmin, provisionTenant, ROLE_TEMPLATES } from '$lib/server/platform';
-import { resolveTenantContext } from '$lib/server/tenancy';
+} from '#lib/server/auth/links.ts';
+import { changePassword, loginWithPassword } from '#lib/server/auth/login.ts';
+import { withinRateLimit } from '#lib/server/auth/rate-limit.ts';
+import { hashSecret } from '#lib/server/auth/secrets.ts';
+import { createSession, revokeUserSessions, validateSession } from '#lib/server/auth/sessions.ts';
+import { issueToken } from '#lib/server/auth/tokens.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { withTenant } from '#lib/server/db/tenant.ts';
+import { createSuperAdmin, provisionTenant, ROLE_TEMPLATES } from '#lib/server/platform.ts';
+import { resolveTenantContext } from '#lib/server/tenancy.ts';
 import { appUrl, connect, ownerUrl } from './db';
 
 let app: Kysely<DB>;

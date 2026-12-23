@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import type { Kysely } from 'kysely';
-import type { Permission } from '$lib/domain/permissions';
-import type { DB } from '$lib/server/db/schema';
-import { userMemberships, withTenant } from '$lib/server/db/tenant';
-import { resolvePermissions } from '$lib/server/rbac';
+import type { Permission } from '#lib/domain/permissions.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { userMemberships, withTenant } from '#lib/server/db/tenant.ts';
+import { resolvePermissions } from '#lib/server/rbac.ts';
 
 export type TenantContext = {
 	id: string;

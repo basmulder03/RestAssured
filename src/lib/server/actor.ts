@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // The acting user within a verified club context, and the checks every service call makes.
 import type { Kysely, Transaction } from 'kysely';
-import type { Permission } from '$lib/domain/permissions';
-import type { DB } from '$lib/server/db/schema';
-import { withTenant } from '$lib/server/db/tenant';
-import { DomainError } from '$lib/server/errors';
-import type { TenantContext } from '$lib/server/tenancy';
+import type { Permission } from '#lib/domain/permissions.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { withTenant } from '#lib/server/db/tenant.ts';
+import { DomainError } from '#lib/server/errors.ts';
+import type { TenantContext } from '#lib/server/tenancy.ts';
 
 export type Actor = { userId: string; tenant: TenantContext };
 

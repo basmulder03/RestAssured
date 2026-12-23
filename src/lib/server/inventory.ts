@@ -2,10 +2,10 @@
 // Asset categories and storage locations of a club.
 import { sql, type Kysely } from 'kysely';
 import * as v from 'valibot';
-import { act, assertId, read, type Actor } from '$lib/server/actor';
-import { auditTenant } from '$lib/server/audit';
-import type { DB } from '$lib/server/db/schema';
-import { DomainError } from '$lib/server/errors';
+import { act, assertId, read, type Actor } from '#lib/server/actor.ts';
+import { auditTenant } from '#lib/server/audit.ts';
+import type { DB } from '#lib/server/db/schema.d.ts';
+import { DomainError } from '#lib/server/errors.ts';
 
 export const CATEGORY_KINDS = ['instrument', 'clothing', 'accessory', 'case'] as const;
 export type CategoryKind = (typeof CATEGORY_KINDS)[number];

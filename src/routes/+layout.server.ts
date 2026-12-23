@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { userMemberships } from '$lib/server/db/tenant';
-import { runtime } from '$lib/server/runtime';
+import { userMemberships } from '#lib/server/db/tenant.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { LayoutServerLoad } from './$types';
 
 export const load: LayoutServerLoad = async ({ locals }) => {

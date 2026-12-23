@@ -14,7 +14,7 @@ import {
 	themeCss,
 	themeProblems,
 	type Theme
-} from '$lib/domain/theme';
+} from '#lib/domain/theme.ts';
 
 describe('contrast', () => {
 	it('matches known WCAG values', () => {

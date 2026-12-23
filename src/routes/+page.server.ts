@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { redirect } from '@sveltejs/kit';
-import { userMemberships } from '$lib/server/db/tenant';
-import { runtime } from '$lib/server/runtime';
+import { userMemberships } from '#lib/server/db/tenant.ts';
+import { runtime } from '#lib/server/runtime.ts';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ locals }) => {

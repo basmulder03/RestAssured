@@ -9,10 +9,10 @@ import {
 	permissionDescriptionKey,
 	permissionGroupKey,
 	permissionLabelKey
-} from '$lib/domain/permissions';
-import { buildDictionaries, type Dictionary } from '$lib/i18n/dictionaries';
-import { messageVariables } from '$lib/i18n/format';
-import { DEFAULT_LOCALE, LOCALES } from '$lib/i18n/locales';
+} from '#lib/domain/permissions.ts';
+import { buildDictionaries, type Dictionary } from '#lib/i18n/dictionaries.ts';
+import { messageVariables } from '#lib/i18n/format.ts';
+import { DEFAULT_LOCALE, LOCALES } from '#lib/i18n/locales.ts';
 
 const KEY_FORMAT = /^[a-z0-9_]+(\.[a-z0-9_]+)+$/;
 

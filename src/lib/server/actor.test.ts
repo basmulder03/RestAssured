@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { describe, expect, it } from 'vitest';
-import { isUuid } from '$lib/server/actor';
-import { parseTarget } from '$lib/server/assets';
+import { isUuid } from '#lib/server/actor.ts';
+import { parseTarget } from '#lib/server/assets.ts';
 
 describe('id validation', () => {
 	it('accepts only real UUIDs', () => {
