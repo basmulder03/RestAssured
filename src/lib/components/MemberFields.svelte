@@ -33,9 +33,9 @@
 		aria-invalid={!!errors.email}
 		aria-describedby="email-hint"
 	/>
-	<span class="hint" id="email-hint"
-		>{errors.email ? t(errors.email) : t('members.email_hint')}</span
-	>
+	<span class="hint" id="email-hint">
+		{errors.email ? t(errors.email) : t('members.email_hint')}
+	</span>
 </div>
 <div class="field">
 	<label for="phone">{t('members.field.phone')}</label>

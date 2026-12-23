@@ -19,9 +19,9 @@
 </script>
 
 <nav class="club-nav" aria-label={t('club.nav_label')}>
-	<a href={home} aria-current={page.url.pathname === home ? 'page' : undefined}
-		>{t('club.overview')}</a
-	>
+	<a href={home} aria-current={page.url.pathname === home ? 'page' : undefined}>
+		{t('club.overview')}
+	</a>
 	{#if can('assets:view')}
 		<a href={assets} aria-current={current(assets)}>{t('assets.title')}</a>
 	{/if}

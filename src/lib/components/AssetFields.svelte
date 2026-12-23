@@ -119,12 +119,12 @@
 	<div class="field">
 		<label for="ownership">{t('assets.field.ownership')}</label>
 		<select id="ownership" name="ownership">
-			<option value="club" selected={values.ownership !== 'private'}
-				>{t('assets.ownership.club')}</option
-			>
-			<option value="private" selected={values.ownership === 'private'}
-				>{t('assets.ownership.private')}</option
-			>
+			<option value="club" selected={values.ownership !== 'private'}>
+				{t('assets.ownership.club')}
+			</option>
+			<option value="private" selected={values.ownership === 'private'}>
+				{t('assets.ownership.private')}
+			</option>
 		</select>
 	</div>
 	<div class="field">
@@ -139,9 +139,9 @@
 				<option value={m.id} selected={values.ownerMembershipId === m.id}>{m.label}</option>
 			{/each}
 		</select>
-		<span class="hint"
-			>{errors.ownerMembershipId ? t(errors.ownerMembershipId) : t('assets.owner_hint')}</span
-		>
+		<span class="hint">
+			{errors.ownerMembershipId ? t(errors.ownerMembershipId) : t('assets.owner_hint')}
+		</span>
 	</div>
 </div>
 <div class="field">
